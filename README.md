@@ -15,10 +15,8 @@ There's also a "restore" mode to copy a specific snapshot to the source bucket.
 ## Git repositories
 
 * Main repo: https://gitlab.comwork.io/oss/gcp/gcs-snapshot.git
-* Github mirror: https://github.com/idrissneumann/gcs-snapshot.git
+* Github mirror: https://github.com/comworkio/gcs-snapshot.git
 * Gitlab mirror: https://gitlab.com/ineumann/gcs-snapshot.git
-* Froggit mirror: https://lab.frogg.it/ineumann/gcs-snapshot.git
-* Bitbucket mirror: https://bitbucket.org/idrissneumann/gcs-snapshot.git
 
 ## Environment variables
 
