@@ -1,15 +1,5 @@
 stages:
-  - publish
   - deliver
-
-mirror:
-  stage: publish
-  script:
-    - setsid ./ci/mirror.sh
-  only:
-    - /^(main.*)$/
-  tags:
-    - mirror
 
 deliver:
   stage: deliver
@@ -19,7 +9,7 @@ deliver:
     refs:
       - /^(main.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - docker-compose.yml
       - docker-compose-build.yml
       - ci/docker-deliver.sh
